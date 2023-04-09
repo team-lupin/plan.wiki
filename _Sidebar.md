@@ -1,9 +1,9 @@
 <ul>
   <details>
-    <summary><a href='https://github.com/boostcamp-2020/Project18-A-Boostagram/wiki'>🏡 <b>HOME</b></summary>
+    <summary><a href='https://github.com/team-lupin/plan/wiki'>🏡 <b>HOME</b></summary>
   </details>
   <details>
-    <summary><a href='https://docs.google.com/spreadsheets/d/15O-2NQgtqmfcATbLqEy_oQ1J8dRkiVNf-vBUWoh0N4c/edit?ts=5fb23afd#gid=0'>📒 <b>BACKLOGS</b></summary>
+    <summary><a href='https://www.naver.com'>📒 <b>BACKLOGS</b></summary>
   </details>
   <details>
     <summary>📜 <b>DOCUMENTS</b></summary>
