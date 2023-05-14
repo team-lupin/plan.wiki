@@ -1,9 +1,9 @@
 <ul>
   <details>
-    <summary><a href='https://github.com/team-lupin/plan/wiki'>🏡 <b>HOME</b></summary>
+    <summary>🏡 <b>HOME</b></summary>
   </details>
   <details>
-    <summary><a href='https://www.naver.com'>📒 <b>BACKLOGS</b></summary>
+    <summary>📒 <b>BACKLOGS</b></summary>
   </details>
   <details>
     <summary>📜 <b>DOCUMENTS</b></summary>
