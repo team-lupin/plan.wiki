@@ -5,7 +5,7 @@
 | 김병국[(rlaqudrnr810)](https://github.com/rlaqudrnr810) | 윤종엽[(jyyo0n)](https://github.com/jyyo0n) | 이은송[(eunsongsong)](https://github.com/eunsongsong) | 정지연[(jiyeonyh)](https://github.com/jiyeonyh) |
 | - | - | - | - |
 
- 📚 Tech Stacks
+📚 **Tech Stacks**
 
 #### 📜 [Ground Rules](http://new-m.pay.naver.com)
 
