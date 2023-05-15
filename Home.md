@@ -6,7 +6,7 @@
 | - | - | - | - |
 
 📚 **Tech Stacks**
-|Front-End|Back-End|Infra|
+|Front-End|Back-End|Database|
 |:---:|:---:|:---:|
 ||중앙에서확장||
 <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=java&logoColor=white"> 
