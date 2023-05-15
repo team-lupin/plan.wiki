@@ -6,11 +6,9 @@
 | - | - | - | - |
 
 📚 **Tech Stacks**
-|제목|내용|설명|
+|Front-End|Back-End|Infra|
 |:---:|:---:|:---:|
 ||중앙에서확장||
-|||오른쪽에서 확장|
-|왼쪽에서확장||
 <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=java&logoColor=white"> 
 <img src="https://img.shields.io/badge/html5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> 
 <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"> 
